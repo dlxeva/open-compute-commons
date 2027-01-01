@@ -1,7 +1,7 @@
 # Open Compute Commons (OCC) — Candidate Discussion Draft
 
-Open Compute Commons asks whether people can use AI tools they already control to help complete
-small, verifiable pieces of a public-interest task. A requester would publish one authorized task
+Open Compute Commons asks whether people, using tools they choose or working manually, can help
+complete small, verifiable pieces of a public-interest task. A requester would publish one authorized task
 with explicit acceptance criteria. Contributors would claim pieces, use AI tools in environments
 they control, review the output, and submit it for automated checks and requester-led acceptance.
 
@@ -35,19 +35,28 @@ request for specific criticism of the proposed mechanism.
 
 ## A hypothetical action
 
-Imagine that a community archive has 60 public-domain photographs and wants accessible descriptions
-for its website. The archive has confirmed that the images may be processed and published, and it
-defines a checklist for length, factual grounding, and prohibited identity guesses.
+Imagine a community archive with public-domain scanned catalog cards that need structured metadata.
+The archive confirms permission to process and publish the cards and defines required fields,
+source-line evidence and a rule for uncertain text (mark it for review rather than guessing).
 
-An OCC action could split the collection into independently reviewable Units. A contributor might
-claim five Units, use an AI tool through their own account, correct the drafts, and submit structured
-results. File-level checks could reject malformed entries; the archive, or a reviewer it appoints,
-would decide whether each description is acceptable. OCC would receive the submitted result and
-minimal process evidence, but no login, API key, quota, private chat transcript, or device log.
+Each contributor might correct or extract the fields from a small batch of cards, using AI or doing
+it manually. A checker can reject malformed entries; a willing archive reviewer still compares the
+fields with the source. Independently produced attempts and disagreements may guide review, but
+agreement alone does not establish correctness. OCC receives the submitted result and minimal
+process evidence, not account credentials, quota, private chat transcripts or device logs.
 
-**This action does not exist.** No archive has made this request, no images have been authorized, no
-contributor has done the work, and no output has been accepted. The example only makes the proposed
-flow concrete.
+**This action does not exist.** There is no archive requester, authorized collection, completed task,
+or accepted output. The example only illustrates the proposed flow.
+
+## First practical test: GitHub task board
+
+The separate [OCC Task Board](https://github.com/dlxeva/occ-task-board) is an experimental scaffold:
+issue forms, manual state labels, reviewer assignments, result-envelope checks and an adoption record.
+It is not a control plane or a compute platform. No real units are open yet. Select a real authorized
+need only after its requester and reviewer commit to adoption and acceptance. Calibrate three units
+(target ≤15 minutes work, ≤2 minutes review), then aim for ten real unit cycles. Stop if a direct
+script is sufficient, permission is unclear, reviewer effort is not lower than the manual baseline,
+or accepted output is not used. These thresholds are proposed, not measured success claims.
 
 ## What the repository contains
 
@@ -202,6 +211,10 @@ OCC 只接收结果并做验收，从不汇集、收集或转移任何人的额�
 - **样例全是合成的**：`examples/` 与 `conformance/` 下所有内容标注 `synthetic: true`，
   是占位数据，对任何人都没有使用价值，**不构成公益成果**。
 - **未获任何机构背书**。
+
+第一轮实践准备使用独立的 [GitHub 任务板](https://github.com/dlxeva/occ-task-board)：
+先确认真实需求方、授权材料、验收人和采用承诺；用三条单元校准工作和验收耗时，
+再尝试十条真实闭环。不调度或共享算力，不以结构校验代替人工验收。任务板目前只是脚手架，未启动试点。
 
 协议把本仓库标为 **C0（文档一致）**；这是候选协议自行定义的类别，不是独立认证。
 当前已确认的内部矛盾见 `docs/ERRATA_v0.2.md`，C1–C3 未被主张。

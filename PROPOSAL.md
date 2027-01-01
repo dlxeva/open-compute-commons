@@ -12,20 +12,19 @@
 
 ## 1. The idea in one sentence
 
-Organize AI usage windows that people are willing to contribute — plus model quota and compute that
-institutions might donate — into periodic **public actions**, where each action handles exactly one
-concrete, splittable, checkable, publishable public-interest task.
+Organize volunteers' time and judgement into **public actions**, each addressing one concrete,
+splittable, independently verifiable and publishable public-interest task. Volunteers choose their own
+compliant tools, including manual work; OCC coordinates results, not accounts or compute.
 
 ## 2. Why propose it
 
-Many people hold recurring quota on AI products. The quota rules and renewal windows differ per
-person; no project can assume everyone's allowance expires on the same calendar boundary.
+Education, open research, public culture, accessibility, and public knowledge projects sometimes
+contain small tasks that lack available hands. AI can assist some of those tasks, but whether it
+makes distributed collaboration worthwhile depends on verification cost, permission and adoption.
 
-Meanwhile education, open research, public culture, accessibility, and public knowledge projects
-contain a lot of work that AI assistance suits, and that often lacks budget, tooling, or hands.
-
-The proposal is to test one organizing pattern: concentrate scattered usage windows and donatable
-quota onto **one** public task at a time.
+The proposal is to test one organizing pattern: concentrate willing volunteers on **one** public
+task at a time, split into units with a clear reviewer and an actual destination for accepted results.
+Pooling personal subscription quota is out of scope.
 
 **This is a hypothesis to be tested, not a claim that it works.** It has not been tested.
 
@@ -37,15 +36,19 @@ Organizer and requester co-design the split and write concrete acceptance criter
   → open one action, publish standard shards
   → participants claim work and execute it in an environment they themselves control
   → participants self-audit against the acceptance checklist
-  → participants deliver, with whatever usage evidence they can provide
+  → participants deliver, with minimal result evidence and self-reported tool category
   → automatic checks + human spot-checking
   → publish results, progress, and a contribution ledger
 ```
 
-The unit of coordination is **one public action**, not everyone's billing cycle. Participants join or
-pause according to their own available time, quota, and equipment.
+The unit of coordination is **one public action**, not anyone's billing cycle. Participants join or
+pause according to their available time and chosen tools.
 
-Note that every arrow above describes intended behaviour of a system that **does not exist**.
+The first intended test uses the separate [GitHub task-board scaffold](https://github.com/dlxeva/occ-task-board),
+not a control plane or a compute scheduler. A maintainer and requester would manually select authorized
+work, calibrate three units, and then attempt ten real work-unit cycles. The target is observed
+acceptance and adoption with less requester effort than the manual baseline, not a count of issues or
+AI calls. No pilot has been selected or run; the arrows describe an untested workflow.
 
 ## 4. What would never be collected
 
